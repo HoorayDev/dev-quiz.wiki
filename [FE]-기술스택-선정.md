@@ -1,16 +1,25 @@
 ## 선정스택
+### Main Framework
+* Next.js : React, Typescript 🙌🏻
+### Data fetch
 * 리액트쿼리 
   - https://www.frontendmag.com/insights/react-query-vs-apollo-client/
-* Next.js : React, Typescript 🙌🏻
-* 배포 : netlify
+* axios
+### Distribute
+* netlify
+
+### State management
 * Redux toolkit
+
+### UI libs
 * [SASS](https://sass-lang.com/guide)
 * ESLint + Prettier
-* WebStorm
 * framer motion
 * react hook form
 * storybook
 
+### IDE
+* WebStorm
 
 ## 고려해보고 싶은 기술스택
 
