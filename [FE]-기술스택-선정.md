@@ -3,7 +3,6 @@
 * Next.js : React, Typescript 🙌🏻
 ### Data fetch
 * 리액트쿼리 
-  - https://www.frontendmag.com/insights/react-query-vs-apollo-client/
 * axios
 ### Distribute
 * netlify
